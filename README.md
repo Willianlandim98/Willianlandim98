@@ -13,5 +13,4 @@ Atualmente, estou em transição para a área de Desenvolvimento de Software, cu
     <a target="_blank" href="https://github.com/gui-bus/TechIcons/blob/main/Dark/Power%20BI.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/gui-bus/TechIcons/2f0a8949c67d9dc8dadf1c31bd7dc62fe966901f/Dark/Power%20BI.svg" alt="python" width="42" height="42" /></a>
 <h2>⚡️ Where to find me</h2>
 <p><a target="_blank" href="https://www.linkedin.com/in/willian-landim-061901115/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
-<a href = "landim10@live.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </p>
