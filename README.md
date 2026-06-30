@@ -1,6 +1,4 @@
 <h1>Desenvolvedor em Formação</h1>
-<p>Profissional com 7 anos de experiência como Técnico em Eletrônica, atuando em laboratório de reparo com foco em análise técnica, diagnóstico de falhas, testes e garantia da qualidade. Ao longo da minha trajetória, desenvolvi forte capacidade analítica, comprometimento, responsabilidade e foco no cumprimento de metas.
-Atualmente, estou em transição para a área de Desenvolvimento de Software, cursando Análise e Desenvolvimento de Sistemas e buscando aplicar minha experiência em resolução de problemas, aprendizado contínuo e trabalho em equipe em novos desafios profissionais.</p>
 <h2>🚀 Languages and Tools I Use</h2>
 <p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
   <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="42" height="42" /></a>
